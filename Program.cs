@@ -36,7 +36,7 @@ class program
 
         //Question 2
         //Compiles successfully because the copiesInStock field is internal and can be accessed from within the same assembly.
-        Console.WriteLine("Enter the number of copies you want to purchase: {0}", book.copiesInStock);
+        Console.WriteLine("The number of copies you want to purchase: {0}", book.copiesInStock);
 
         //Question 3
         book.Title = "Clean Code";
